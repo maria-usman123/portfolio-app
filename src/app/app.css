@@ -1,0 +1,12 @@
+header{
+    background-color: rgb(186, 229, 229);
+    text-align: center;
+}
+main{
+    height: 200px;
+}
+footer
+{
+    background-color: aliceblue;
+    text-align: center;
+}
